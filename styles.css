@@ -1,0 +1,40 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+
+
+    body {
+    animation: blueFade 10s infinite alternate;
+    }
+
+    @keyframes blueFade {
+    0%   { background-color: #e0f7fa; }  /* light cyan */
+    25%  { background-color: #b3e5fc; }  /* sky blue */
+    50%  { background-color: #81d4fa; }  /* medium blue */
+    75%  { background-color: #4fc3f7; }  /* deeper blue */
+    100% { background-color: #0288d1; }  /* rich blue */
+    }
+    h1 { text-align: center; }
+    .question-box {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .answers button {
+      display: block;
+      width: 100%;
+      margin: 0.5rem 0;
+      padding: 0.75rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .result {
+      text-align: center;
+      font-size: 1.2rem;
+      margin-top: 1rem;
+    }
